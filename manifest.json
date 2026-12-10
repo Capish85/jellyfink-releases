@@ -9,6 +9,14 @@
     "imageUrl": "https://raw.githubusercontent.com/Capish85/jellyfink-releases/main/jellyfink.png",
     "versions": [
       {
+        "version": "1.22.0.0",
+        "changelog": "Release 1.22.0.0",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/Capish85/jellyfink-releases/releases/download/v1.22.0.0/jellyfink_1.22.0.0.zip",
+        "checksum": "480df903b9b734b5b29c103e25c51d3a",
+        "timestamp": "2026-12-10T07:09:23Z"
+      },
+      {
         "version": "1.21.0.0",
         "changelog": "Release 1.21.0.0",
         "targetAbi": "10.11.0.0",
